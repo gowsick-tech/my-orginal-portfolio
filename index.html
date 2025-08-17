@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gowsick.S - Portfolio</title>
+    <style>
+        /* CSS for the portfolio */
+        :root {
+            --primary-color: #007bff; /* Vibrant Blue */
+            --secondary-color: #ff7f50; /* Coral Orange for accents */
+            --font-color: #2c3e50; /* Dark Charcoal */
+            --background-light: #f4f6f9;
+            --background-card: #ffffff;
+            --border-color: #dcdcdc;
+            --section-bg: #eaf1f7;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--font-color);
+            background-color: var(--background-light);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            overflow: hidden;
+            padding: 0 20px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), #0056b3);
+            color: #fff;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .header img.profile-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #fff;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .header img.profile-photo:hover {
+            transform: scale(1.05);
+        }
+
+        .header h1 {
+            margin: 15px 0 5px;
+            font-size: 3rem;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            margin: 0;
+            color: #d1e2f6;
+        }
+
+        .section {
+            background: var(--background-card);
+            margin: 30px 0;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+        }
+
+        .summary-box {
+            background-color: var(--section-bg);
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        .project-item, .skill-item, .certification-item {
+            margin-bottom: 30px;
+            padding-left: 20px;
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .project-item h3, .skill-item h4, .certification-item h4 {
+            margin: 0 0 8px;
+            color: var(--font-color);
+        }
+
+        .project-item p, .certification-item p {
+            margin: 0;
+            color: #555;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        li::before {
+            content: '•';
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-info div {
+            background-color: var(--background-light);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .contact-info h4 {
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 0;
+            }
+            .header h1 {
+                font-size: 2.5rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="container">
+            <img src="image_bbbf7a.jpg" alt="Gowsick.S Photo" class="profile-photo">
+            <h1>Gowsick.S</h1>
+            <p>Electronics and Communication Engineering Undergraduate</p>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <h2 class="section-title">Professional Summary</h2>
+            <div class="summary-box">
+                <p>Motivated B.Tech Electronics and Communication Engineering student with a strong foundation in embedded systems, programming, and PCB design. Passionate about emerging technologies including IoT and cybersecurity with hands-on experience in Python, C programming, and STM32 development. Seeking opportunities to apply technical skills and problem-solving abilities in real-world engineering projects.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Projects and Experiences</h2>
+            <div class="project-item">
+                <h3>PCB Design and development projects</h3>
+                <p><em>Online Tools Implementation | 2024</em></p>
+                <ul>
+                    <li>Designed and developed printed circuit boards using EasyEDA and other online design tools.</li>
+                    <li>Applied knowledge of electronic circuit principles to create functional PCB layouts.</li>
+                    <li>Demonstrated proficiency in component placement, routing, and design rule checking.</li>
+                    <li>Gained hands-on experience in translating schematic designs to physical board layouts.</li>
+                </ul>
+            </div>
+            <div class="project-item">
+                <h3>Physics Class Project Competition</h3>
+                <p><em>Academic Competition | 2024</em></p>
+                <ul>
+                    <li>Participated in competitive physics-based project showcasing practical application of theoretical concepts.</li>
+                    <li>Collaborated with team members to develop innovative solutions to engineering challenges.</li>
+                    <li>Applied problem-solving skills and technical knowledge to create project deliverables.</li>
+                    <li>Enhanced presentation and communication skills through project demonstration.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Skills & Abilities</h2>
+            <ul>
+                <li><strong>Programming Languages:</strong> Python, C, JavaScript</li>
+                <li><strong>Development Tools:</strong> STM32CUBEIDE, EasyEDA</li>
+                <li><strong>Hardware & Systems:</strong> Embedded Systems, STM32 Microcontrollers</li>
+                <li><strong>Design & Simulation:</strong> PCB Design, Circuit Simulation</li>
+                <li><strong>Technologies:</strong> Internet of Things (IoT), Cybersecurity Fundamentals</li>
+                <li><strong>Software Development:</strong> Object-Oriented Programming, Algorithm Design</li>
+                <li><strong>Problem-Solving:</strong> Analytical thinking, Technical Troubleshooting</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Certifications and Awards</h2>
+            <div class="certification-item">
+                <h4>Cybersecurity & Technology</h4>
+                <ul>
+                    <li>Introduction to Cybersecurity Awareness - HP Life</li>
+                    <li>Internet of Things - Infosys</li>
+                    <li>Introduction to Internet of Things - Cisco Networking Academy</li>
+                </ul>
+            </div>
+            <div class="certification-item">
+                <h4>Programming & Development</h4>
+                <ul>
+                    <li>Python Essentials 1 & 2 - Cisco Networking Academy</li>
+                    <li>JavaScript Essentials 1 & 2 - Cisco Networking Academy</li>
+                </ul>
+            </div>
+            <div class="certification-item">
+                <h4>Professional Development</h4>
+                <ul>
+                    <li>Customer Experience for Business Success - HP Life</li>
+                    <li>TCS iON Career Edge - Young Professional - TCS iON</li>
+                    <li>Simulation and Designing PCB Boards - Udemy</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Contact Information</h2>
+            <div class="contact-info">
+                <div>
+                    <h4>Phone</h4>
+                    <p>+91 7904930903</p>
+                </div>
+                <div>
+                    <h4>LinkedIn</h4>
+                    <p><a href="https://linkedin.com/in/gowsick-saravanan" target="_blank">linkedin.com/in/gowsick-saravanan</a></p>
+                </div>
+                <div>
+                    <h4>Email</h4>
+                    <p>saravananhc151@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        console.log("Portfolio loaded successfully with an updated color scheme!");
+    </script>
+
+</body>
+</html>
